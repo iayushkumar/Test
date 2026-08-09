@@ -1,1 +1,3 @@
-print("aj")
+name = "syush"
+
+print(f"Hello {name}")
